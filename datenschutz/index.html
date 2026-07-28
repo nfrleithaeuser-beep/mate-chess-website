@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Datenschutz — Mate!</title>
+    <meta name="theme-color" content="#17181c" />
+    <meta name="robots" content="index, follow" />
+    <link rel="stylesheet" href="/stil.css" />
+  </head>
+  <!--
+    ⚠️ WORTLAUT NICHT FREI ÄNDERN.
+    Dieser Text ist WÖRTLICH derselbe wie in der App (src/ui/texte/about.ts im
+    privaten Spiel-Repo, Schlüssel `verantwortlich` … `widerspruch` sowie die
+    Listen CLOUD_DATEN und LOKALE_DATEN). Zwei Fassungen desselben
+    Rechtstextes, die auseinanderlaufen, sind schlimmer als eine schlechte.
+    Wer hier etwas ändert, ändert es DORT mit — und umgekehrt.
+  -->
+  <body>
+    <main>
+      <a class="zurueck" href="/">‹ Zurück</a>
+      <h1>DATENSCHUTZ</h1>
+      <div class="rule"></div>
+
+      <p>Verantwortlich (i.S.d. DSGVO): Magic Pencil Publishing, Inhaberin Maike Leithäuser, Wustermarker Straße 101, 13583 Berlin, Deutschland.</p>
+      <p>Kontakt: <a href="mailto:info@mate-chess.com">info@mate-chess.com</a></p>
+
+      <h2>Ohne Konto</h2>
+      <p>Ohne Konto verlässt kein Spielstand das Gerät: Schach-Engine, Statistiken und Partien bleiben lokal. Übertragen werden auch ohne Konto nur die anonymen Fehler- und Nutzungszähler (siehe unten).</p>
+
+      <h2>Mit Konto</h2>
+      <p>Mit Konto werden diese Daten bei unserem Auftragsverarbeiter Supabase gespeichert:</p>
+      <dl>
+        <dt>Konto</dt><dd>E-Mail-Adresse (bei E-Mail-Konto) bzw. die Kennung des Anmelde-Dienstes (Google/Apple/Facebook), Anmeldezeitpunkte</dd>
+        <dt>Profil</dt><dd>Anzeigename, Elo-Wertung, Beitrittsdatum</dd>
+        <dt>Statistiken</dt><dd>Siege/Niederlagen/Remis je Modus, Spielzeit, Zug- und Kampfzahlen</dd>
+        <dt>Online-Partien</dt><dd>Zugfolge, Stellung, Uhrstände, Ergebnis, beide Spieler-Kennungen</dd>
+        <dt>Elo-Verlauf</dt><dd>Wertung nach jeder gewerteten Partie</dd>
+        <dt>Freunde</dt><dd>gesendete und angenommene Freundschaftsanfragen</dd>
+        <dt>Matchanfragen</dt><dd>Herausforderungen zwischen zwei Konten</dd>
+        <dt>Suchlauf</dt><dd>Warteschlangen-Eintrag während der Gegnersuche (wird beim Paaren gelöscht)</dd>
+        <dt>Fehler- und Nutzungszähler</dt><dd>auch ohne Konto: Absturzmeldungen (Fehlertext, Aufrufkette) und Zählwerte (App-Start, beendete Partie, ergebnislose Gegnersuche) mit Version, Plattform und der zufälligen Installations-Kennung — ohne Bezug zu Konto, Name oder E-Mail</dd>
+        <dt>Push-Gerätetoken</dt><dd>nur mit deiner Zustimmung für Fernpartien: die Zustell-Kennung deines Geräts, je Gerät und Konto eine — dient allein der Benachrichtigung „Gegner hat gezogen"</dd>
+      </dl>
+      <p>Serverstandort: Server in der Europäischen Union (Frankfurt am Main, Deutschland). Eine einzige Ausnahme verlässt die EU: stimmst du den Benachrichtigungen für Fernpartien zu, geht das Gerätetoken an den Zustelldienst Google (Firebase Cloud Messaging) in den USA — auf iPhones zusätzlich an Apple (APNs), über den Google die Nachricht ausliefert. Ohne diese Zustimmung findet keine Übermittlung in Drittländer statt.</p>
+      <p>Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO) — ohne diese Daten ist kein Online-Spiel möglich.</p>
+      <p>Anzeigename und Elo sind für Mitspieler sichtbar (Gegner, Freundesliste). E-Mail-Adressen sieht niemand außer dir.</p>
+
+      <h2>Nur auf dem Gerät</h2>
+      <p>Diese Daten legt die App auf dem Gerät ab; mit dem Löschen der App verschwinden sie. Nur die eigens gekennzeichnete Installations-Kennung wird zusätzlich an uns gesendet:</p>
+      <dl>
+        <dt><code>schachgame.profile.v1</code></dt><dd>Gast-Profil: Kennung, Anzeigename, Startdatum</dd>
+        <dt><code>schachgame.stats.v1</code></dt><dd>Statistiken</dd>
+        <dt><code>schachgame.stats.merged.v1</code></dt><dd>Merke, welches Konto zuletzt zusammengeführt wurde</dd>
+        <dt><code>schachgame.games.v1</code></dt><dd>letzte 50 Partien inkl. Analyse</dd>
+        <dt><code>schachgame.puzzles.v1</code></dt><dd>gelöste Übungen</dd>
+        <dt><code>schachgame.settings</code></dt><dd>Einstellungen</dd>
+        <dt><code>schachgame.grafik.v1</code></dt><dd>zuletzt stabile Grafikstufe</dd>
+        <dt><code>schachgame.installation.v1</code></dt><dd>zufällige Kennung dieser Installation — wird mit jeder Fehler- und Zählmeldung an unseren Server gesendet; enthält keine Angaben zu deiner Person</dd>
+        <dt><code>schachgame.telemetrie.tag.v1</code></dt><dd>Tag des zuletzt gezählten App-Starts</dd>
+        <dt><code>schachgame.push.geraet.v1</code></dt><dd>zufällige Kennung dieses Geräts für Fernpartie-Benachrichtigungen (nur nach deiner Zustimmung)</dd>
+        <dt><code>sb-…-auth-token</code></dt><dd>Anmelde-Token von Supabase (nur mit Konto)</dd>
+      </dl>
+
+      <h2>Löschen</h2>
+      <p>Löschen: „Konto endgültig löschen" im Profil entfernt Konto, Profil, Statistiken, Elo-Verlauf, Freundschaften und Anfragen sofort und vollständig.</p>
+      <p>Laufende Partien werden dabei als Aufgabe gewertet. Gespielte Partien selbst bleiben erhalten — aber ohne deine Kennung, also ohne Personenbezug: nur Zugfolge, Stellung und Ergebnis. Das ist nötig, damit dein Gegner seine Partien-Historie und seine Elo-Wertung behält, die er ohne dein Zutun sonst verlöre.</p>
+
+      <h2>Werbung und Weitergabe</h2>
+      <p>Es gibt keine Werbung, keine Analyse-Dienste Dritter und kein geräteübergreifendes Tracking. Weitergegeben wird nichts — mit einer Ausnahme: das Gerätetoken für Fernpartie-Benachrichtigungen, das technisch bedingt über Google (Firebase) und auf iPhones zusätzlich über Apple zugestellt wird und nur entsteht, wenn du dem zustimmst. Rechtsgrundlage dafür ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); du kannst sie jederzeit in den Systemeinstellungen deines Geräts widerrufen.</p>
+
+      <h2>Fehler- und Nutzungszähler</h2>
+      <p>Damit Fehler auffallen und wir sehen, was gespielt wird, zählen wir selbst mit — ohne Personenbezug: Abstürze (Fehlertext, Aufrufkette, Version, Plattform) sowie App-Starts, beendete Partien und ergebnislose Gegnersuchen. Zugeordnet werden sie einer zufälligen Kennung dieser Installation, die weder deinen Namen noch dein Konto noch deine E-Mail-Adresse kennt; sie verschwindet mit dem Löschen der App. Rechtsgrundlage ist unser berechtigtes Interesse an einer fehlerfreien App (Art. 6 Abs. 1 lit. f DSGVO). Diese Zählwerte löschen wir nach 90 Tagen.</p>
+      <p>Widerspruchsrecht: Du kannst dieser Zählung jederzeit widersprechen — schalte dazu „Fehler- und Nutzungszähler" in den Einstellungen aus, dann sendet die App nichts mehr. Bereits gesendete Zeilen tragen keinen Personenbezug und lassen sich deshalb nicht einzeln zuordnen oder herausnehmen; sie verfallen mit der 90-Tage-Frist.</p>
+
+      <nav class="fuss">
+        <a href="/">Start</a>
+        <a href="/impressum">Impressum</a>
+        <a href="mailto:info@mate-chess.com">Kontakt</a>
+      </nav>
+    </main>
+  </body>
+</html>
